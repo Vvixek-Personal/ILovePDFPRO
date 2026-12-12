@@ -1,22 +1,67 @@
+<div align="center">
+
 # iLovePDF Pro
 
-A browser-based PDF workspace built with React, TypeScript and Vite. The current tool registry contains 22 workflows spanning document organization, optimization, conversion, editing and security.
+### A browser-based workspace for everyday PDF tasks.
+
+Organize pages, convert documents, edit PDFs and prepare files for download from one responsive interface.
+
+<br/>
+
+<img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
+<img src="https://img.shields.io/badge/TYPESCRIPT-7-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/VITE-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/PDF-WORKSPACE-E5322D?style=for-the-badge" alt="PDF workspace" />
+
+<br/><br/>
+
+<a href="https://github.com/Vvixek-Personal/ILovePDFPRO"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
+<a href="https://github.com/Vvixek-Personal/ILovePDFPRO/issues"><img src="https://img.shields.io/badge/REPORT-AN_ISSUE-E5322D?style=for-the-badge" alt="Report an issue" /></a>
+
+<br/><br/>
+
+**Created by Vivek Singh · Glow Labs**
+
+</div>
+
+---
+
+## Overview
+
+iLovePDF Pro is a React and TypeScript web application that brings a collection of PDF workflows into one responsive interface. The project is organized around individual tools, reusable upload and preview components, and a shared PDF-processing layer.
+
+The tool registry currently contains **22 PDF tool entries** across document organization, optimization, conversion, editing and security.
 
 ## Tool collection
 
-| Area | Included tools |
+| Category | Tools |
 | --- | --- |
-| Organize | Merge, split, arrange and rotate PDF pages |
-| Optimize | Compress and repair PDFs |
-| Convert | JPG to PDF, text to PDF, PDF to JPG, PDF to text and OCR |
-| Edit | Edit, sign, watermark, number, add text and crop pages |
-| Security | Redact, protect, unlock, edit metadata and compare PDFs |
+| Organize | Merge PDF, Split PDF, Organize PDF, Rotate PDF |
+| Optimize | Compress PDF, Repair PDF |
+| Convert | JPG to PDF, Text to PDF, PDF to JPG, PDF to Text, OCR PDF |
+| Edit and sign | Edit PDF, Sign PDF, Watermark PDF, Page Numbers, Add Text, Crop PDF |
+| Security and inspect | Redact PDF, Protect PDF, Unlock PDF, Metadata Editor, Compare PDF |
 
-## Stack
+The tool interfaces include drag-and-drop file selection, previews and result screens where supported. The exact capabilities and output behavior depend on the selected tool and the source document.
 
-React 19, TypeScript, Vite, pdf-lib, jsPDF, PDF.js and JSZip.
+## Built with
+
+- **React 19** and **TypeScript** for the application interface.
+- **Vite** for local development and production bundling.
+- **pdf-lib** and **jsPDF** for PDF creation and document manipulation.
+- **PDF.js** for rendering and text extraction.
+- **JSZip** for ZIP-based outputs.
+- **Supabase client** and Google sign-in integration code for account-related flows.
+- **Framer Motion / Motion** and **Lucide** for interface motion and icons.
 
 ## Run locally
+
+### Requirements
+
+- A recent Node.js release supported by the installed Vite version.
+- npm.
+
+### Install
 
 ~~~bash
 git clone https://github.com/Vvixek-Personal/ILovePDFPRO.git
@@ -25,15 +70,64 @@ npm install
 npm run dev
 ~~~
 
-Other checks: `npm run lint`, `npm test`, `npm run build`.
+Vite starts on port **3000** as configured in package.json.
 
-The repository includes optional Gemini and hosted-app configuration through `.env.example`. Never commit live credentials. Many PDF operations are browser-side, but account and hosted integration paths may communicate with configured services; review the feature implementation before using confidential documents.
+### Useful commands
 
-No LICENSE file is currently present.
+| Command | Purpose |
+| --- | --- |
+| <code>npm run dev</code> | Start local development |
+| <code>npm run build</code> | Create the production bundle |
+| <code>npm run preview</code> | Preview the production bundle |
+| <code>npm run lint</code> | Run the TypeScript check |
+| <code>npm test</code> | Run the repository smoke test |
+
+## Configuration
+
+The repository includes an <code>.env.example</code> template. Copy it to a local environment file and provide values only for integrations you intend to use.
+
+| Variable | Purpose |
+| --- | --- |
+| <code>GEMINI_API_KEY</code> | Credential for Gemini-backed integration paths |
+| <code>APP_URL</code> | Public application URL used by hosted/runtime callbacks |
+
+Do not commit real API keys, OAuth secrets or service credentials. Some account features also depend on correctly configured Supabase and Google OAuth settings in the deployment environment.
+
+## Project structure
+
+~~~text
+src/
+├── components/
+│   ├── common/       # Upload, preview, privacy and result components
+│   ├── layout/       # Header, footer, navigation and dialogs
+│   └── tools/        # Individual PDF tool interfaces
+├── config/           # Tool registry and categories
+├── contexts/         # Auth, language, toast and workflow state
+├── lib/              # PDF engine, renderer and service clients
+├── pages/            # Home, tool, history, vault and policy pages
+└── types/            # Shared TypeScript models
+scripts/              # Smoke test and URL loader helpers
+~~~
+
+## Privacy and document quality
+
+Many document operations are implemented as browser-side workflows, but the application also contains account, job-history and hosted integration paths. Do not assume every feature is fully offline or that no metadata is sent to a configured service. Review the relevant tool implementation before processing confidential documents.
+
+The OCR screen currently includes PDF text extraction and a placeholder fallback path for files without extractable text. Do not rely on that fallback as genuine optical character recognition for scanned pages. Inspect OCR, redaction, repair and compression results before using them for legal, financial or archival work.
+
+Keep original copies of important files and verify output documents after every transformation.
+
+## Development status
+
+The tool catalogue describes the current project surface, not a guarantee that every feature handles every document edge case. Tool implementations and integrations may change as development continues.
+
+## License
+
+No LICENSE file is currently present. All rights remain with the respective copyright holder unless a license is added.
 
 ## Creator
 
-**Vivek Singh · Glow Labs**
+**Vivek Singh** · **Glow Labs**
 
 GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
 
