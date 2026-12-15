@@ -9,6 +9,9 @@
   <img src="https://img.shields.io/github/issues/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=github&label=issues" alt="Open issues" />
   <img src="https://img.shields.io/github/last-commit/Vvixek-Personal/ILovePDFPRO/main?style=for-the-badge&logo=github&label=last%20commit" alt="Last commit" />
   <img src="https://img.shields.io/github/contributors/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=github&label=contributors" alt="Contributors" />
+
+  <img src="https://img.shields.io/github/repo-size/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&label=repo%20size" alt="Repository size" />
+  <img src="https://img.shields.io/github/languages/top/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&label=primary%20language" alt="Primary language" />
 </p>
 <!-- GLOW-LABS-README-HERO:END -->
 
@@ -139,10 +142,13 @@ The tool catalogue describes the current project surface, not a guarantee that e
 
 No LICENSE file is currently present. All rights remain with the respective copyright holder unless a license is added.
 
-## Creator
+## Maintainer & project links
 
-**Vivek Singh** · **Glow Labs**
+Built by **Vivek Singh** · **Glow Labs**.
 
-GitHub: [@Vvixek-Personal](https://github.com/Vvixek-Personal)
+- **Repository:** [ILovePDFPRO](https://github.com/Vvixek-Personal/ILovePDFPRO)
+- **Issues and feedback:** [Open an issue](https://github.com/Vvixek-Personal/ILovePDFPRO/issues)
+- **Releases:** [View all releases](https://github.com/Vvixek-Personal/ILovePDFPRO/releases)
+- **GitHub profile:** [@Vvixek-Personal](https://github.com/Vvixek-Personal)
 
 © 2026 Vivek Singh · Glow Labs.
