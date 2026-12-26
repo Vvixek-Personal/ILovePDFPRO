@@ -1,89 +1,66 @@
-<!-- GLOW-LABS-README-HERO:START -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0%3AE5322D%2C100%3A641E16&text=iLovePDF%20Pro&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=PDF%20tools%2C%20one%20focused%20workspace&descAlignY=60&animation=fadeIn" alt="iLovePDF Pro banner" />
-</p>
-<p align="center">
-  <a href="https://github.com/Vvixek-Personal/ILovePDFPRO"><img src="https://img.shields.io/github/stars/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=github&label=stars" alt="GitHub stars" /></a>
-  <img src="https://img.shields.io/github/commit-activity/t/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=git&label=commit%20activity" alt="Commit activity" />
-  <img src="https://img.shields.io/github/forks/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=github&label=forks" alt="Forks" />
-  <img src="https://img.shields.io/github/issues/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=github&label=issues" alt="Open issues" />
-  <img src="https://img.shields.io/github/last-commit/Vvixek-Personal/ILovePDFPRO/main?style=for-the-badge&logo=github&label=last%20commit" alt="Last commit" />
-  <img src="https://img.shields.io/github/contributors/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&logo=github&label=contributors" alt="Contributors" />
-  <img src="https://img.shields.io/github/repo-size/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&label=repository%20size" alt="Repository size" />
-  <img src="https://img.shields.io/github/languages/top/Vvixek-Personal/ILovePDFPRO?style=for-the-badge&label=primary%20language" alt="Primary language" />
-</p>
-<p align="center">
-  <a href="https://github.com/Vvixek-Personal/ILovePDFPRO"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore repository" /></a>
-  <a href="https://github.com/Vvixek-Personal/ILovePDFPRO/issues"><img src="https://img.shields.io/badge/REPORT-AN_ISSUE-E5322D?style=for-the-badge" alt="Report an issue" /></a>
-  <a href="https://github.com/Vvixek-Personal/ILovePDFPRO/releases"><img src="https://img.shields.io/badge/VIEW-RELEASES-238636?style=for-the-badge&logo=github&logoColor=white" alt="View releases" /></a>
-</p>
-<p align="center"><strong>Vivek Singh · Glow Labs</strong> &nbsp; <img src="https://img.shields.io/badge/DOCS-26%20DEC%202026-64748B?style=flat-square" alt="Documentation refreshed 26 December 2026" /></p>
-<!-- GLOW-LABS-README-HERO:END -->
-
+<!-- GLOW-LABS-README:START -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0%3A450A0A%2C55%3AB91C1C%2C100%3AEF4444&text=iLovePDF%20Pro&fontSize=56&fontColor=FFFFFF&fontAlignY=42&desc=PDF%20workflows%2C%20without%20the%20busywork&descAlignY=68&animation=fadeIn" alt="iLovePDF Pro — PDF workflows without the busywork" />
 
-# iLovePDF Pro
+  <h3>Everyday PDF tools in one browser-based workspace.</h3>
+  <p>Organise pages, convert files, annotate documents, and prepare PDFs for download.</p>
 
-### A browser-based workspace for everyday PDF tasks.
-
-Organize pages, convert documents, edit PDFs and prepare files for download from one responsive interface.
-
-<br/>
-
-<img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
-<img src="https://img.shields.io/badge/TYPESCRIPT-7-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/VITE-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/PDF-WORKSPACE-E5322D?style=for-the-badge" alt="PDF workspace" />
-
-<br/><br/>
-
-<a href="https://github.com/Vvixek-Personal/ILovePDFPRO"><img src="https://img.shields.io/badge/VIEW-REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
-<a href="https://github.com/Vvixek-Personal/ILovePDFPRO/issues"><img src="https://img.shields.io/badge/REPORT-AN_ISSUE-E5322D?style=for-the-badge" alt="Report an issue" /></a>
-
-<br/><br/>
-
-**Created by Vivek Singh · Glow Labs**
-
+  <p>
+    <a href="https://github.com/Vvixek-Personal/ILovePDFPRO"><img src="https://img.shields.io/github/stars/Vvixek-Personal/ILovePDFPRO?style=flat-square&logo=github&label=stars" alt="Stars"></a>
+    <img src="https://img.shields.io/github/commit-activity/t/Vvixek-Personal/ILovePDFPRO?style=flat-square&logo=git&label=commits" alt="Commit activity">
+    <img src="https://img.shields.io/github/last-commit/Vvixek-Personal/ILovePDFPRO?style=flat-square&logo=github&label=updated" alt="Last commit">
+    <img src="https://img.shields.io/badge/TOOLS-21-E5322D?style=flat-square" alt="21 configured tools">
+  </p>
+  <p>
+    <a href="https://github.com/Vvixek-Personal/ILovePDFPRO">Repository</a> ·
+    <a href="https://github.com/Vvixek-Personal/ILovePDFPRO/issues">Issues</a>
+  </p>
+  <sub><strong>Vivek Singh · Glow Labs</strong></sub>
 </div>
+<!-- GLOW-LABS-README:END -->
 
 ---
 
 ## Overview
 
-iLovePDF Pro is a React and TypeScript web application that brings a collection of PDF workflows into one responsive interface. The project is organized around individual tools, reusable upload and preview components, and a shared PDF-processing layer.
+iLovePDF Pro is a React and TypeScript application for common PDF tasks. The interface is organised around a tool catalogue, reusable upload and preview components, and shared PDF-processing utilities.
 
-The tool registry currently contains **22 PDF tool entries** across document organization, optimization, conversion, editing and security.
+The current tool registry contains **21 configured tools**. Tool support and output fidelity vary by operation and by the structure of the input document.
 
-## Tool collection
+## Tool directory
 
-| Category | Tools |
-| --- | --- |
-| Organize | Merge PDF, Split PDF, Organize PDF, Rotate PDF |
-| Optimize | Compress PDF, Repair PDF |
-| Convert | JPG to PDF, Text to PDF, PDF to JPG, PDF to Text, OCR PDF |
-| Edit and sign | Edit PDF, Sign PDF, Watermark PDF, Page Numbers, Add Text, Crop PDF |
-| Security and inspect | Redact PDF, Protect PDF, Unlock PDF, Metadata Editor, Compare PDF |
+| Workflow | Tools |
+|---|---|
+| **Organise** | Merge PDF · Split PDF · Organise PDF · Rotate PDF |
+| **Optimise** | Compress PDF · Repair PDF |
+| **Convert to PDF** | JPG to PDF · Text to PDF |
+| **Convert from PDF** | PDF to JPG · PDF to Text · OCR PDF* |
+| **Edit and annotate** | Edit PDF · Sign PDF · Watermark PDF · Page Numbers · Add Text · Crop PDF |
+| **Security and inspect** | Redact PDF* · Protect PDF · Unlock PDF · Metadata Editor · Compare PDF |
 
-The tool interfaces include drag-and-drop file selection, previews and result screens where supported. The exact capabilities and output behavior depend on the selected tool and the source document.
+<sub>*OCR and redaction have important limitations described in the document-safety section below. Do not treat these as substitutes for dedicated, validated tools.</sub>
 
 ## Built with
 
-- **React 19** and **TypeScript** for the application interface.
-- **Vite** for local development and production bundling.
-- **pdf-lib** and **jsPDF** for PDF creation and document manipulation.
-- **PDF.js** for rendering and text extraction.
-- **JSZip** for ZIP-based outputs.
-- **Supabase client** and Google sign-in integration code for account-related flows.
-- **Framer Motion / Motion** and **Lucide** for interface motion and icons.
+| Area | Technology |
+|---|---|
+| Application | React 19, TypeScript |
+| Development and bundling | Vite 8 |
+| PDF creation and editing | pdf-lib, jsPDF |
+| PDF rendering and extraction | PDF.js |
+| Batch output | JSZip |
+| Account / hosted integrations | Supabase client, Google sign-in integration |
+| Motion and interface | Motion / Framer Motion, Lucide |
+| Styling | Tailwind CSS 4 |
 
-## Run locally
+## Start developing
 
 ### Requirements
 
-- A recent Node.js release supported by the installed Vite version.
-- npm.
+- Node.js version compatible with the Vite version in package.json
+- npm
 
-### Install
+### Install and run
 
 ~~~bash
 git clone https://github.com/Vvixek-Personal/ILovePDFPRO.git
@@ -92,37 +69,37 @@ npm install
 npm run dev
 ~~~
 
-Vite starts on port **3000** as configured in package.json.
+The Vite development server is configured to listen on port **3000**.
 
-### Useful commands
+### Available scripts
 
-| Command | Purpose |
-| --- | --- |
-| <code>npm run dev</code> | Start local development |
-| <code>npm run build</code> | Create the production bundle |
-| <code>npm run preview</code> | Preview the production bundle |
-| <code>npm run lint</code> | Run the TypeScript check |
-| <code>npm test</code> | Run the repository smoke test |
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create the production bundle |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run the TypeScript check |
+| `npm test` | Run the repository smoke test |
 
 ## Configuration
 
-The repository includes an <code>.env.example</code> template. Copy it to a local environment file and provide values only for integrations you intend to use.
+An `.env.example` file is provided. Copy it to a local environment file and fill in only the integrations you intend to use.
 
 | Variable | Purpose |
-| --- | --- |
-| <code>GEMINI_API_KEY</code> | Credential for Gemini-backed integration paths |
-| <code>APP_URL</code> | Public application URL used by hosted/runtime callbacks |
+|---|---|
+| `GEMINI_API_KEY` | Credential for Gemini-backed integration paths |
+| `APP_URL` | Public app URL used by hosted/runtime callbacks |
 
-Do not commit real API keys, OAuth secrets or service credentials. Some account features also depend on correctly configured Supabase and Google OAuth settings in the deployment environment.
+Some account-related flows also depend on correctly configured Supabase and Google OAuth settings in the deployment environment. Never commit API keys, OAuth secrets, or service credentials.
 
-## Project structure
+## How the project is organised
 
 ~~~text
 src/
 ├── components/
-│   ├── common/       # Upload, preview, privacy and result components
+│   ├── common/       # Upload, preview, privacy and result UI
 │   ├── layout/       # Header, footer, navigation and dialogs
-│   └── tools/        # Individual PDF tool interfaces
+│   └── tools/        # Individual PDF tool screens
 ├── config/           # Tool registry and categories
 ├── contexts/         # Auth, language, toast and workflow state
 ├── lib/              # PDF engine, renderer and service clients
@@ -131,37 +108,33 @@ src/
 scripts/              # Smoke test and URL loader helpers
 ~~~
 
-## Privacy and document quality
+## Document safety and known limitations
 
-Many document operations are implemented as browser-side workflows, but the application also contains account, job-history and hosted integration paths. Do not assume every feature is fully offline or that no metadata is sent to a configured service. Review the relevant tool implementation before processing confidential documents.
+PDFs can contain sensitive personal, legal, financial, or business information. Review the implementation and test outputs before using a tool on important documents.
 
-The OCR screen currently includes PDF text extraction and a placeholder fallback path for files without extractable text. Do not rely on that fallback as genuine optical character recognition for scanned pages. Inspect OCR, redaction, repair and compression results before using them for legal, financial or archival work.
+- **Processing location:** many document operations run in the browser, but the project also contains account and hosted integration paths. Do not assume every feature is fully offline.
+- **OCR:** an OCR tool entry exists, but the current scanned-document recognition path is not a dependable production OCR pipeline. Do not rely on it to accurately read scanned pages.
+- **Redaction:** the current redaction implementation draws black rectangles over page content. It does not securely remove the underlying original text or objects. Do not use it to redact confidential information.
+- **Repair:** the repair routine can rebuild a readable container in some failure cases; that is not a guarantee that lost source content can be recovered.
+- **Unlocking:** the current encrypted-PDF path renders pages into a new document. This can affect selectable text, links, forms, metadata, and other document structure.
+- **Compression and conversion:** inspect output quality, page order, fonts, and embedded images after processing.
 
-Keep original copies of important files and verify output documents after every transformation.
+Keep an untouched copy of the original file. For secure redaction, archival conversion, or regulated workflows, use a specialist tool with independently verified output.
 
 ## Development status
 
-The tool catalogue describes the current project surface, not a guarantee that every feature handles every document edge case. Tool implementations and integrations may change as development continues.
+The tool catalogue describes the current application surface, not a promise that every PDF variant or edge case is supported. Contributions that improve reliability, accessibility, document compatibility, and test coverage are welcome.
 
 ## License
 
-No LICENSE file is currently present. All rights remain with the respective copyright holder unless a license is added.
+No LICENSE file is currently present in the repository. All rights remain with the respective copyright holder unless a license is added.
 
-## Maintainer & project links
+---
 
-> **Documentation refreshed:** 26 December 2026. This README was checked against the current `main` branch; use the linked Releases page to confirm which packaged builds are published.
-
-Maintained by **Vivek Singh** · **Glow Labs**.
-
-- **Repository:** [ILovePDFPRO](https://github.com/Vvixek-Personal/ILovePDFPRO)
-- **Issues and feedback:** [Open an issue](https://github.com/Vvixek-Personal/ILovePDFPRO/issues)
-- **Releases:** [View all releases](https://github.com/Vvixek-Personal/ILovePDFPRO/releases)
-- **GitHub profile:** [@Vvixek-Personal](https://github.com/Vvixek-Personal)
-
-© 2026 Vivek Singh · Glow Labs.
-
-## Connect with me
-
-- **GitHub:** [@Vvixek-Personal](https://github.com/Vvixek-Personal)
-- **Studio:** Glow Labs
-
+<div align="center">
+  <strong>Created by Vivek Singh · Glow Labs</strong><br>
+  <a href="https://github.com/Vvixek-Personal">GitHub profile</a> ·
+  <a href="https://github.com/Vvixek-Personal/ILovePDFPRO">Project repository</a> ·
+  <a href="https://github.com/Vvixek-Personal/ILovePDFPRO/issues">Feedback and issues</a>
+  <br><sub>README reviewed against the main branch · 26 December 2026</sub>
+</div>
