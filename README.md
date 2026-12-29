@@ -138,3 +138,30 @@ No LICENSE file is currently present in the repository. All rights remain with t
   <a href="https://github.com/Vvixek-Personal/ILovePDFPRO/issues">Feedback and issues</a>
   <br><sub>README reviewed against the main branch · 26 December 2026</sub>
 </div>
+
+---
+
+## Additional project notes
+
+
+## Detailed workflow guidance
+
+### Typical document workflow
+
+1. Choose a tool from the catalogue based on the intended operation.
+2. Select the source PDF or supported image/text input.
+3. Review the selected file and the operation's available options.
+4. Run the operation and wait for processing to finish.
+5. Inspect the resulting document before downloading or sharing it.
+
+### Output validation
+
+For conversion and page-management features, check page count, page order, rotation, image quality, text selection, hyperlinks, fonts and metadata where relevant. For multi-file operations, test mixed page sizes and unusually large inputs. Keep the original document unchanged until the output has been verified.
+
+### Privacy-minded development
+
+Avoid logging document contents, filenames containing personal information, or extracted text. Keep test PDFs synthetic or public-domain. Treat browser-side processing as a design characteristic of individual tools, not a blanket guarantee that every workflow is offline; consult each integration path before making privacy claims.
+
+### Contribution focus
+
+When adding a tool, keep its catalogue metadata, screen, processing implementation and validation behavior aligned. Include clear unsupported-input feedback and test both successful processing and failure cases.
